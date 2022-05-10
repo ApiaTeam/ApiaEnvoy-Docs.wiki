@@ -29,7 +29,7 @@ Remove x and z and put region there like this:
 You can keep the y setting or delete it, its your choice. If you delete it plugin will select region's y coord as minimum and maximum.
 ***
 ### I have NBT items and want to put it in the loots. How can I do that?
-First download [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) then restart the server. Now there is red pill and blue pill choice carefully.
+First download [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) then restart the server. Now there is red pill and blue pill choose carefully.
 * The red pill: Via config editing
 * * Just add nbt_data then put data inside it like:
 ```
