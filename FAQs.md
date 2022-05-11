@@ -82,5 +82,6 @@ envoy_dates:
     # Valid values: 0-59
     minute: 23
     # Global envoy id. Which is the world it belongs to and the id.
+    # You first need to configure global envoy for this.
     world_id: 'world_0'
 ```
