@@ -40,7 +40,7 @@ loots:
     nbt_data: '{SomeCoolTag:1b}'
 ```
 * The blue pill: Via menu
-* * Run `/ApiaEnvoy Menu` then select platform or global then add loot then I suggest you to use adding bulk look which opens a GUI and you put your NBT item then click OK. After that you can customize chance & other stuff in the config. If you use normal add item button you will need to edit everything via menu which is slower than the config.
+* * Run `/ApiaEnvoy Menu` then select platform or global then add loot. Then I suggest you to use adding bulk loot which opens a GUI and you put your NBT items then click OK. After that you can customize chance & other stuff in the config. If you use normal add item button you will need to edit everything via menu which is slower than the config.
 ***
 ### I want to drop an envoy on a specific day and time. How can I do that?
 #### For platform envoys
